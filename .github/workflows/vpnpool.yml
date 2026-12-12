@@ -1,4 +1,4 @@
-﻿name: vpnpool
+name: vpnpool
 
 on:
   schedule:
